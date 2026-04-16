@@ -1,0 +1,29 @@
+[
+    {
+      "category": "Some Tips",
+      "icon": "compass-outline",
+      "color": "#075465",
+      "tips": [
+        {
+          "title": "Best Installation Method (iOS)",
+          "body": "For the most stable experience with the fewest revokes, use Signulous. It is a paid code-signing service that allows for easy installation and updates. Link: https://www.signulous.com/"
+        },
+        {
+          "title": "Best Installation Method (Android)",
+          "body": "The Rooted Launcher is the recommended method for Android. It uses the official Pokémon GO app from the Play Store and overlays iPogo features, significantly reducing the risk of detection compared to modified APKs."
+        },
+        {
+          "title": "Respect Cooldowns",
+          "body": "Always follow the Cooldown Chart to avoid account flags. If you perform an action in one location (like catching a Pokémon or spinning a stop), wait the required time based on the distance traveled before acting in a new location."
+        },
+        {
+          "title": "Use Virtual Go Plus",
+          "body": "Enable the 'Virtual Go Plus' feature in settings to automatically catch Pokémon and spin stops while you walk. This is highly effective for farming Stardust and XP while multitasking."
+        },
+        {
+          "title": "Shiny Scanner & Map",
+          "body": "Turn on 'Shiny Scanner' to see if Pokémon on the map are Shiny before clicking them. Combine this with the 'Block Non-Shiny' setting to save time and only engage with the encounters you want."
+        }
+      ]
+    }
+  ]
